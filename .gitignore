@@ -1,0 +1,11 @@
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Assets/AssetStoreTools*
+vs/
+*.csproj
+*.unityproj
+*.suo
+*.userprefs
