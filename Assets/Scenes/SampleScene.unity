@@ -137,7 +137,7 @@ GameObject:
   - component: {fileID: 69527160}
   - component: {fileID: 69527159}
   - component: {fileID: 69527161}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248,6 +248,14 @@ MonoBehaviour:
   jumpHeight: 2
   maxAirJump: 2
   maxGroundAngle: 25
+  maxSnapSpeed: 100
+  probeDistance: 1
+  probeMask:
+    serializedVersion: 2
+    m_Bits: 1075
+  stairMask:
+    serializedVersion: 2
+    m_Bits: 1024
 --- !u!96 &69527160
 TrailRenderer:
   serializedVersion: 3
